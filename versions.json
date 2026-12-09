@@ -46,9 +46,9 @@
     }
   },
   "9.0": {
-    "version": "9.0.8",
+    "version": "9.0.9",
     "valkey-server": {
-      "version": "9.0.8"
+      "version": "9.0.9"
     },
     "modules": {
       "valkey-json": {
