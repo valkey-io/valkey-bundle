@@ -23,9 +23,9 @@
     }
   },
   "8.1": {
-    "version": "8.1.12",
+    "version": "8.1.13",
     "valkey-server": {
-      "version": "8.1.12"
+      "version": "8.1.13"
     },
     "modules": {
       "valkey-json": {
