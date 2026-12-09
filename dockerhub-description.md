@@ -18,8 +18,8 @@
 - [`9.1.5-alpine`, `9.1-alpine`](https://github.com/valkey-io/valkey-bundle/blob/mainline/9.1/alpine/Dockerfile)
 - [`9.0.8`, `9.0`, `9.0.8-trixie`, `9.0-trixie`](https://github.com/valkey-io/valkey-bundle/blob/mainline/9.0/debian/Dockerfile)
 - [`9.0.8-alpine`, `9.0-alpine`](https://github.com/valkey-io/valkey-bundle/blob/mainline/9.0/alpine/Dockerfile)
-- [`8.1.12`, `8.1`, `8`, `8.1.12-trixie`, `8.1-trixie`, `8-trixie`](https://github.com/valkey-io/valkey-bundle/blob/mainline/8.1/debian/Dockerfile)
-- [`8.1.12-alpine`, `8.1-alpine`, `8-alpine`](https://github.com/valkey-io/valkey-bundle/blob/mainline/8.1/alpine/Dockerfile)
+- [`8.1.13`, `8.1`, `8`, `8.1.13-trixie`, `8.1-trixie`, `8-trixie`](https://github.com/valkey-io/valkey-bundle/blob/mainline/8.1/debian/Dockerfile)
+- [`8.1.13-alpine`, `8.1-alpine`, `8-alpine`](https://github.com/valkey-io/valkey-bundle/blob/mainline/8.1/alpine/Dockerfile)
 ## Latest unstable
 - [`unstable`, `unstable-trixie`](https://github.com/valkey-io/valkey-bundle/blob/mainline/unstable/debian/Dockerfile)
 - [`unstable-alpine`](https://github.com/valkey-io/valkey-bundle/blob/mainline/unstable/alpine/Dockerfile)
@@ -38,7 +38,7 @@ This image is built on top of the official Valkey base image and simplifies depl
 | 9.2.1 |[9.2.1](https://github.com/valkey-io/valkey/releases/tag/9.2.1) | [1.1.0](https://github.com/valkey-io/valkey-json/releases/tag/1.1.0)| [1.0.1](https://github.com/valkey-io/valkey-bloom/releases/tag/1.0.1)| [1.3.0](https://github.com/valkey-io/valkey-search/releases/tag/1.3.0) | [1.1.1](https://github.com/valkey-io/valkey-ldap/releases/tag/1.1.1) |
 | 9.1.5 |[9.1.4](https://github.com/valkey-io/valkey/releases/tag/9.1.4) | [1.0.3](https://github.com/valkey-io/valkey-json/releases/tag/1.0.3)| [1.0.1](https://github.com/valkey-io/valkey-bloom/releases/tag/1.0.1)| [1.2.1](https://github.com/valkey-io/valkey-search/releases/tag/1.2.1) | [1.1.1](https://github.com/valkey-io/valkey-ldap/releases/tag/1.1.1) |
 | 9.0.8 |[9.0.8](https://github.com/valkey-io/valkey/releases/tag/9.0.8) | [1.0.3](https://github.com/valkey-io/valkey-json/releases/tag/1.0.3)| [1.0.1](https://github.com/valkey-io/valkey-bloom/releases/tag/1.0.1)| [1.0.3](https://github.com/valkey-io/valkey-search/releases/tag/1.0.3) | [1.0.1](https://github.com/valkey-io/valkey-ldap/releases/tag/1.0.1) |
-| 8.1.12 |[8.1.12](https://github.com/valkey-io/valkey/releases/tag/8.1.12) | [1.0.3](https://github.com/valkey-io/valkey-json/releases/tag/1.0.3)| [1.0.1](https://github.com/valkey-io/valkey-bloom/releases/tag/1.0.1)| [1.0.3](https://github.com/valkey-io/valkey-search/releases/tag/1.0.3) | [1.0.1](https://github.com/valkey-io/valkey-ldap/releases/tag/1.0.1) |
+| 8.1.13 |[8.1.13](https://github.com/valkey-io/valkey/releases/tag/8.1.13) | [1.0.3](https://github.com/valkey-io/valkey-json/releases/tag/1.0.3)| [1.0.1](https://github.com/valkey-io/valkey-bloom/releases/tag/1.0.1)| [1.0.3](https://github.com/valkey-io/valkey-search/releases/tag/1.0.3) | [1.0.1](https://github.com/valkey-io/valkey-ldap/releases/tag/1.0.1) |
 
 
 # Security
